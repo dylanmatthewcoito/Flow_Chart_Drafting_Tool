@@ -1,0 +1,12 @@
+node_modules/
+lib/
+temp/
+dist/
+jest-output/
+lib-commonjs/
+release/
+sharepoint/solution/debug/
+sharepoint/solution/*.sppkg
+*.log
+.heft/
+.rush/

@@ -1,0 +1,32 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "flow-chart-drafting-tool-client-side-solution",
+    "id": "fd7b47c2-9dc1-4ad0-8443-3fb14d3d8d11",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": false,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "Internal",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.23.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "Internal flowchart drafting tool"
+      },
+      "longDescription": {
+        "default": "An internal SharePoint app for drafting manufacturing flowcharts."
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    }
+  },
+  "paths": {
+    "zippedPackage": "solution/flow-chart-drafting-tool.sppkg"
+  }
+}
